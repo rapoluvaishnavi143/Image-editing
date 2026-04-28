@@ -5,3 +5,5 @@ st.write("hello World")
 
 st.write("Deep Learning")
 
+st.image("Butterfly Img")
+
